@@ -1,0 +1,85 @@
+html, body{
+  min-height: calc(var(--vh, 1vh) * 100);
+}
+
+body {
+  font-family: "Open Sans", Avenir, Helvetica, Arial, sans-serif;
+  font-optical-sizing: auto;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.container {
+  max-width: 1920px;
+  margin: 0 auto;
+  width: 100%;
+  height: calc(var(--vh, 1vh) * 100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.slider__track {
+  display: flex;
+  transition: transform 0.3s ease;
+}
+
+.slider-slide {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+.slider-slide__image {
+  width: 100%;
+  aspect-ratio: 16/9;
+}
+
+.slider-nav {
+  position: absolute;
+  z-index: 1;
+  bottom: 4rem;
+  right: 4rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.slider-nav__button button {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  margin: 0;
+  background-color: lightgreen;
+  border: 1px solid green;
+  border-radius: 50%;
+  color: green;
+  transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.slider-nav__button button:hover {
+  transform: scale(1.1);
+}
+
+.slider-nav__button button:active {
+  background-color: green;
+  color: lightgreen;
+}
+
+.slider-nav__button button svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.slider-info {
+  margin-top: 1rem;
+  text-align: center;
+}

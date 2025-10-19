@@ -1,0 +1,5 @@
+strict: true
+rules:
+  mandatory-start: false
+  mandatory-test: false
+  no-unix-double-ampersand: false

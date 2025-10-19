@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport"
+        content="width=device-width, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0"/>
+  <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet"
+  />
+  <link href="https://cdn.jsdelivr.net/npm/modern-css-reset@1.4.0/dist/reset.min.css" rel="stylesheet"/>
+
+  <title>Synergy slider</title>
+</head>
+<body>
+<div class="container">
+  <div class="slider">
+    <div class="slider__track">
+      <div class="slider__slide slider-slide">
+        <img class="slider-slide__image" src="/images/slider/1.jpg" alt="Slider image №2"/>
+      </div>
+      <div class="slider__slide slider-slide">
+        <img class="slider-slide__image" src="/images/slider/2.jpg" alt="Slider image №1"/>
+      </div>
+      <div class="slider__slide slider-slide">
+        <img class="slider-slide__image" src="/images/slider/3.jpg" alt="Slider image №3"/>
+      </div>
+      <div class="slider__slide slider-slide">
+        <img class="slider-slide__image" src="/images/slider/4.jpg" alt="Slider image №4"/>
+      </div>
+    </div>
+    <div class="slider__nav slider-nav">
+      <div class="slider-nav__button -prev">
+        <button type="button" title="Назад">
+          <svg
+            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="icon icon-tabler icons-tabler-outline icon-tabler-chevrons-left"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+            <path d="M11 7l-5 5l5 5"/>
+            <path d="M17 7l-5 5l5 5"/>
+          </svg>
+        </button>
+      </div>
+      <div class="slider-nav__button -next">
+        <button type="button" title="Вперед">
+          <svg
+            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="icon icon-tabler icons-tabler-outline icon-tabler-chevrons-right"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+            <path d="M7 7l5 5l-5 5"/>
+            <path d="M13 7l5 5l-5 5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="slider__info slider-info"></div>
+  </div>
+</div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
